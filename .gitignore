@@ -1,0 +1,8 @@
+# Local deployment credentials
+*.pem
+*.key
+*.p12
+*.jks
+.env
+.env.*
+!.env.example
