@@ -40,5 +40,10 @@ out/
 .env
 .env.*
 !.env.example
-application-local.yml
+
 *.postman_environment.json
+
+*.pem
+*.key
+*.p12
+*.jks
